@@ -7,13 +7,67 @@ This is an overview of repositories and packages that form part of the `iliad_di
 _This page is auto-generated for ROS distribution `kinetic`._
 
 
+# Cloning all repositories
+Copy the following code block into the file `.rosinstall` in your `src/` directory of your workspace and run `wstool up` to pull in all sources at once. An easy way to do it is `cat >> .rosinstall` and pasting the block below, followed by `[Ctrl-D]`, and then runnning `wstool up`. In order to the install all dependencies required to compile the code, simply do this in your source dir:
+1. `rosdep update`
+2. `rosdep install -i --from-paths .`
+
+
+```
+- git:
+    local-name: fremen
+    uri: https://github.com/strands-project/fremen.git
+    version: master
+- git:
+    local-name: bayes_tracking
+    uri: https://github.com/LCAS/bayestracking.git
+    version: master
+- git:
+    local-name: people_detection
+    uri: https://github.com/lcas/people_detection.git
+    version: kinetic-devel
+- git:
+    local-name: mongodb_store
+    uri: https://github.com/strands-project/mongodb_store.git
+    version: kinetic-devel
+- git:
+    local-name: iliad_distribution
+    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git
+    version: master
+- git:
+    local-name: spencer_people_tracking
+    uri: https://github.com/lcas/spencer_people_tracking.git
+    version: master
+- git:
+    local-name: strands_perception_people
+    uri: https://github.com/strands-project/strands_perception_people.git
+    version: kinetic-devel
+- git:
+    local-name: strands_qsr_lib
+    uri: https://github.com/strands-project/strands_qsr_lib.git
+    version: master
+- git:
+    local-name: oru_navigation
+    uri: https://github.com/OrebroUniversity/navigation_oru-release.git
+    version: master
+- git:
+    local-name: strands_hri
+    uri: https://github.com/strands-project/strands_hri.git
+    version: kinetic-devel
+- git:
+    local-name: acado
+    uri: https://github.com/LCAS/acado.git
+    version: stable
+
+```
+
 ---
 
 # [fremen](https://github.com/strands-project/fremen.git)
 Source Code: https://github.com/strands-project/fremen.git (branch: master)
 
 
-## `rosinstall` definition:
+__`rosinstall` definition:__
 
 ```
 - git:
@@ -22,7 +76,8 @@ Source Code: https://github.com/strands-project/fremen.git (branch: master)
     version: master
 ```
 
-## Included Packages:
+__included packages:__
+
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [fremenserver](apt://ros-kinetic-fremenserver) | Tom Krajnik | Tom Krajnik | MIT | [`genmsg`](#) , [`catkin`](#) , [`roscpp`](#) , [`actionlib_msgs`](#) , [`message_runtime`](#) , [`actionlib`](#)  |
@@ -34,7 +89,7 @@ Source Code: https://github.com/strands-project/fremen.git (branch: master)
 Source Code: https://github.com/LCAS/bayestracking.git (branch: master)
 
 
-## `rosinstall` definition:
+__`rosinstall` definition:__
 
 ```
 - git:
@@ -43,7 +98,8 @@ Source Code: https://github.com/LCAS/bayestracking.git (branch: master)
     version: master
 ```
 
-## Included Packages:
+__included packages:__
+
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [bayes_tracking](apt://ros-kinetic-bayes-tracking) | Christian Dondrup, Marc Hanheide | Nicola Bellotto | MIT | [`catkin`](#) , [`cv_bridge`](#)  |
@@ -53,7 +109,7 @@ Source Code: https://github.com/LCAS/bayestracking.git (branch: master)
 Source Code: https://github.com/lcas/people_detection.git (branch: kinetic-devel)
 
 
-## `rosinstall` definition:
+__`rosinstall` definition:__
 
 ```
 - git:
@@ -62,7 +118,8 @@ Source Code: https://github.com/lcas/people_detection.git (branch: kinetic-devel
     version: kinetic-devel
 ```
 
-## Included Packages:
+__included packages:__
+
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [people_msgs](apt://ros-kinetic-people-msgs) | Marc Hanheide | Caroline Pantofaru | BSD | [`message_generation`](#) , [`catkin`](#) , [`message_runtime`](#) , [`geometry_msgs`](#) , [`std_msgs`](#)  |
@@ -72,7 +129,7 @@ Source Code: https://github.com/lcas/people_detection.git (branch: kinetic-devel
 Source Code: https://github.com/strands-project/mongodb_store.git (branch: kinetic-devel)
 
 
-## `rosinstall` definition:
+__`rosinstall` definition:__
 
 ```
 - git:
@@ -81,7 +138,8 @@ Source Code: https://github.com/strands-project/mongodb_store.git (branch: kinet
     version: kinetic-devel
 ```
 
-## Included Packages:
+__included packages:__
+
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [mongodb_store_msgs](apt://ros-kinetic-mongodb-store-msgs) | Nick Hawes | Nick Hawes | MIT | [`message_generation`](#) , [`actionlib_msgs`](#) , [`message_runtime`](#) , [`catkin`](#) , [`actionlib`](#)  |
@@ -93,7 +151,7 @@ Source Code: https://github.com/strands-project/mongodb_store.git (branch: kinet
 Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git (branch: master)
 
 
-## `rosinstall` definition:
+__`rosinstall` definition:__
 
 ```
 - git:
@@ -102,7 +160,8 @@ Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git (bran
     version: master
 ```
 
-## Included Packages:
+__included packages:__
+
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [iliad_distribution](apt://ros-kinetic-iliad-distribution) | Marc Hanheide |  | MIT | [`hrsi_velocity_costmaps`](#strands_hri) , [`frongo`](#fremen) , [`catkin`](#) , [`navigation_oru`](#oru_navigation) , [`spencer_people_tracking_full`](#spencer_people_tracking) , [`hrsi_launch`](#strands_hri) , [`frongoweb`](#fremen)  |
@@ -112,7 +171,7 @@ Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git (bran
 Source Code: https://github.com/lcas/spencer_people_tracking.git (branch: master)
 
 
-## `rosinstall` definition:
+__`rosinstall` definition:__
 
 ```
 - git:
@@ -121,7 +180,8 @@ Source Code: https://github.com/lcas/spencer_people_tracking.git (branch: master
     version: master
 ```
 
-## Included Packages:
+__included packages:__
+
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [spencer_perception_mocks](apt://ros-kinetic-spencer-perception-mocks) | Dr. Mock |  | BSD | [`spencer_tracking_msgs`](#spencer_people_tracking) , [`catkin`](#) , [`roscpp`](#) , [`spencer_vision_msgs`](#spencer_people_tracking) , [`roslib`](#) , [`std_msgs`](#) , [`spencer_human_attribute_msgs`](#spencer_people_tracking) , [`rospy`](#) , [`sensor_msgs`](#) , [`geometry_msgs`](#)  |
@@ -161,7 +221,7 @@ Source Code: https://github.com/lcas/spencer_people_tracking.git (branch: master
 Source Code: https://github.com/strands-project/strands_perception_people.git (branch: kinetic-devel)
 
 
-## `rosinstall` definition:
+__`rosinstall` definition:__
 
 ```
 - git:
@@ -170,7 +230,8 @@ Source Code: https://github.com/strands-project/strands_perception_people.git (b
     version: kinetic-devel
 ```
 
-## Included Packages:
+__included packages:__
+
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [bayes_people_tracker](apt://ros-kinetic-bayes-people-tracker) | Marc Hanheide | Christian Dondrup | MIT | [`bayes_tracking`](#bayes_tracking) , [`catkin`](#) , [`roscpp`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`tf`](#) , [`geometry_msgs`](#) , [`people_msgs`](#people_detection) , [`visualization_msgs`](#) , [`message_generation`](#) , [`rosbag_migration_rule`](#)  |
@@ -180,7 +241,7 @@ Source Code: https://github.com/strands-project/strands_perception_people.git (b
 Source Code: https://github.com/strands-project/strands_qsr_lib.git (branch: master)
 
 
-## `rosinstall` definition:
+__`rosinstall` definition:__
 
 ```
 - git:
@@ -189,7 +250,8 @@ Source Code: https://github.com/strands-project/strands_qsr_lib.git (branch: mas
     version: master
 ```
 
-## Included Packages:
+__included packages:__
+
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [qsr_lib](apt://ros-kinetic-qsr-lib) | Yiannis Gatsoulis, Marc Hanheide |  | MIT | [`roslib`](#) , [`catkin`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`rostest`](#) , [`rospy`](#) , [`rosunit`](#) , [`message_generation`](#)  |
@@ -200,7 +262,7 @@ Source Code: https://github.com/strands-project/strands_qsr_lib.git (branch: mas
 Source Code: https://github.com/OrebroUniversity/navigation_oru-release.git (branch: master)
 
 
-## `rosinstall` definition:
+__`rosinstall` definition:__
 
 ```
 - git:
@@ -209,7 +271,8 @@ Source Code: https://github.com/OrebroUniversity/navigation_oru-release.git (bra
     version: master
 ```
 
-## Included Packages:
+__included packages:__
+
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [orunav_constraint_extract](apt://ros-kinetic-orunav-constraint-extract) | Henrik Andreasson |  | TODO | [`nav_msgs`](#) , [`catkin`](#) , [`roscpp`](#) , [`orunav_conversions`](#oru_navigation) , [`orunav_msgs`](#oru_navigation) , [`std_msgs`](#) , [`orunav_geometry`](#oru_navigation) , [`cmake_modules`](#) , [`orunav_generic`](#oru_navigation) , [`orunav_rviz`](#oru_navigation) , [`tf`](#)  |
@@ -246,7 +309,7 @@ Source Code: https://github.com/OrebroUniversity/navigation_oru-release.git (bra
 Source Code: https://github.com/strands-project/strands_hri.git (branch: kinetic-devel)
 
 
-## `rosinstall` definition:
+__`rosinstall` definition:__
 
 ```
 - git:
@@ -255,7 +318,8 @@ Source Code: https://github.com/strands-project/strands_hri.git (branch: kinetic
     version: kinetic-devel
 ```
 
-## Included Packages:
+__included packages:__
+
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [hrsi_state_prediction](apt://ros-kinetic-hrsi-state-prediction) | Christian Dondrup | Christian Dondrup | MIT | [`catkin`](#) , [`hrsi_representation`](#strands_hri) , [`message_generation`](#) , [`rospy`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`qsr_prob_rep`](#strands_qsr_lib)  |
@@ -268,7 +332,7 @@ Source Code: https://github.com/strands-project/strands_hri.git (branch: kinetic
 Source Code: https://github.com/LCAS/acado.git (branch: stable)
 
 
-## `rosinstall` definition:
+__`rosinstall` definition:__
 
 ```
 - git:
@@ -277,7 +341,8 @@ Source Code: https://github.com/LCAS/acado.git (branch: stable)
     version: stable
 ```
 
-## Included Packages:
+__included packages:__
+
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [acado](apt://ros-kinetic-acado) | Marc Hanheide |  | LGPLv3 | [`catkin`](#)  |
