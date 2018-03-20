@@ -14,7 +14,7 @@ _Dependency Graph (download as [PDF](repos.pdf))_
 See the [documentation](https://github.com/LCAS/rosdistro/wiki#using-the-l-cas-repository-if-you-just-want-to-use-our-software) to enable the Ubuntu repositories to be ready to install binary releases. To install all packages documented here, simply run 
 
 ```
-sudo apt install kmo_cpi_interface kmo_fork_control kmo_navserver iliad_distribution
+sudo apt install ros-kinetic-kmo-cpi-interface ros-kinetic-kmo-fork-control ros-kinetic-kmo-navserver ros-kinetic-iliad-distribution
 ```
 
 after having enabled the repositories.
