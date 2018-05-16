@@ -1,8 +1,10 @@
 This is an overview of repositories and packages that form part of the distribution. Included are all repositories and packages that are hosted under one of the following organisations:
-* [lcas](https://github.com/LCAS)
+* [palmieri](https://gitsvn-nt.oru.se/palmieri)
+* [lcas](https://github.com/lcas)
 * [iliad](https://gitsvn-nt.oru.se/iliad)
 * [strands-project](https://github.com/strands-project)
 * [orebrouniversity](https://github.com/OrebroUniversity)
+* [iliad-project](https://github.com/iliad-project)
 * [federicopecora](https://github.com/FedericoPecora)
 * [marc-hanheide](https://gitsvn-nt.oru.se/marc-hanheide)
 
@@ -37,9 +39,21 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/strands-project/mongodb_store.git
     version: kinetic-devel
 - git:
+    local-name: scitos_apps
+    uri: https://github.com/strands-project/scitos_apps.git
+    version: hydro-devel
+- git:
+    local-name: iliad_human_perception
+    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git
+    version: master
+- git:
     local-name: iliad_execution
     uri: https://gitsvn-nt.oru.se/iliad/software/iliad_execution.git
     version: master
+- git:
+    local-name: steering_functions
+    uri: https://github.com/iliad-project/steering_functions.git
+    version: iliad
 - git:
     local-name: strands_ui
     uri: https://github.com/strands-project/strands_ui.git
@@ -48,10 +62,6 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     local-name: people_detection
     uri: https://github.com/lcas/people_detection.git
     version: kinetic-devel
-- git:
-    local-name: iliad_distribution
-    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git
-    version: master
 - git:
     local-name: strands_hri
     uri: https://github.com/strands-project/strands_hri.git
@@ -93,6 +103,10 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/strands-project/strands_apps.git
     version: kinetic-devel
 - git:
+    local-name: iliad_smp
+    uri: https://gitsvn-nt.oru.se/palmieri/iliad_smp.git
+    version: master
+- git:
     local-name: strands_perception_people
     uri: https://github.com/strands-project/strands_perception_people.git
     version: kinetic-devel
@@ -113,9 +127,9 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://gitsvn-nt.oru.se/marc-hanheide/kmo_interfaces.git
     version: master
 - git:
-    local-name: scitos_apps
-    uri: https://github.com/strands-project/scitos_apps.git
-    version: hydro-devel
+    local-name: iliad_distribution
+    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git
+    version: master
 - git:
     local-name: coordination_oru_ros
     uri: https://github.com/FedericoPecora/coordination_oru_ros.git
@@ -171,6 +185,47 @@ __included packages:__
 | [mongodb_store](apt://ros-kinetic-mongodb-store) | Chris Burbridge, Nick Hawes | Chris Burbridge, Nick Hawes | MIT | [`mongodb_store_msgs`](#mongodb_store) , [`catkin`](#) , [`roscpp`](#) , [`std_srvs`](#) , [`std_msgs`](#) , [`topic_tools`](#) , [`rostest`](#) , [`geometry_msgs`](#) , [`message_generation`](#) , [`rospy`](#) , [`libmongocxx_ros`](#mongodb_store)  |
 ---
 
+# [scitos_apps](https://github.com/strands-project/scitos_apps.git)
+Source Code: https://github.com/strands-project/scitos_apps.git (branch: hydro-devel)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: scitos_apps
+    uri: https://github.com/strands-project/scitos_apps.git
+    version: hydro-devel
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [scitos_ptu](apt://ros-kinetic-scitos-ptu) | Christian Dondrup |  | MIT | [`catkin`](#) , [`message_generation`](#) , [`rospy`](#) , [`actionlib`](#) , [`sensor_msgs`](#) , [`actionlib_msgs`](#)  |
+| [scitos_teleop](apt://ros-kinetic-scitos-teleop) | Christian Dondrup | Nick Hawes, Christian Dondrup | MIT | [`scitos_msgs`](#scitos_common) , [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`rospy`](#) , [`joy`](#) , [`message_generation`](#) , [`geometry_msgs`](#)  |
+---
+
+# [iliad_human_perception](https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git)
+Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git (branch: master)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: iliad_human_perception
+    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git
+    version: master
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [iliad_human_perception_launch](apt://ros-kinetic-iliad-human-perception-launch) | Timm Linder |  | TODO | [`catkin`](#) , [`spencer_people_tracking_full`](#spencer_people_tracking) , [`multimaster_fkie`](#)  |
+---
+
 # [iliad_execution](https://gitsvn-nt.oru.se/iliad/software/iliad_execution.git)
 Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_execution.git (branch: master)
 
@@ -190,6 +245,26 @@ __included packages:__
 | ------- | ---------- | ------- | ------- | ---------- |
 | [iliad_topological](apt://ros-kinetic-iliad-topological) | marc |  | TODO | [`topological_navigation`](#strands_navigation) , [`catkin`](#) , [`topological_utils`](#strands_navigation) , [`rospy`](#) , [`topological_rviz_tools`](#strands_navigation) , [`strands_navigation_msgs`](#strands_navigation)  |
 | [iliad_executive](apt://ros-kinetic-iliad-executive) | marc |  | TODO | [`task_executor`](#strands_executive) , [`catkin`](#) , [`rospy`](#) , [`scheduler`](#strands_executive) , [`mdp_plan_exec`](#strands_executive)  |
+---
+
+# [steering_functions](https://github.com/iliad-project/steering_functions.git)
+Source Code: https://github.com/iliad-project/steering_functions.git (branch: iliad)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: steering_functions
+    uri: https://github.com/iliad-project/steering_functions.git
+    version: iliad
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [steering_functions](apt://ros-kinetic-steering-functions) | Marc Hanheide | Holger Banzhaf | Apache-2.0 | [`nav_msgs`](#) , [`catkin`](#) , [`roscpp`](#) , [`costmap_2d`](#) , [`roslib`](#) , [`cmake_modules`](#) , [`geometry_msgs`](#) , [`visualization_msgs`](#) , [`tf`](#)  |
 ---
 
 # [strands_ui](https://github.com/strands-project/strands_ui.git)
@@ -234,26 +309,6 @@ __included packages:__
 | [people_msgs](apt://ros-kinetic-people-msgs) | Marc Hanheide | Caroline Pantofaru | BSD | [`message_generation`](#) , [`catkin`](#) , [`message_runtime`](#) , [`geometry_msgs`](#) , [`std_msgs`](#)  |
 ---
 
-# [iliad_distribution](https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git)
-Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git (branch: master)
-
-
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: iliad_distribution
-    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git
-    version: master
-```
-
-__included packages:__
-
-| package | maintainer | authors | licence | depends on |
-| ------- | ---------- | ------- | ------- | ---------- |
-| [iliad_distribution](apt://ros-kinetic-iliad-distribution) | Marc Hanheide |  | MIT | [`kmo_cpi_interface`](#kmo_interfaces) , [`frongo`](#fremen) , [`catkin`](#) , [`spencer_people_tracking_full`](#spencer_people_tracking) , [`velodyne`](#velodyne) , [`iliad_executive`](#iliad_execution) , [`frongoweb`](#fremen) , [`hrsi_velocity_costmaps`](#strands_hri) , [`iliad_topological`](#iliad_execution) , [`navigation_oru`](#oru_navigation) , [`kmo_fork_control`](#kmo_interfaces) , [`hrsi_launch`](#strands_hri) , [`kmo_navserver`](#kmo_interfaces) , [`coordination_oru_ros`](#coordination_oru_ros)  |
----
-
 # [strands_hri](https://github.com/strands-project/strands_hri.git)
 Source Code: https://github.com/strands-project/strands_hri.git (branch: kinetic-devel)
 
@@ -272,9 +327,9 @@ __included packages:__
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [hrsi_state_prediction](apt://ros-kinetic-hrsi-state-prediction) | Christian Dondrup | Christian Dondrup | MIT | [`catkin`](#) , [`hrsi_representation`](#strands_hri) , [`message_generation`](#) , [`rospy`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`qsr_prob_rep`](#strands_qsr_lib)  |
-| [hrsi_velocity_costmaps](apt://ros-kinetic-hrsi-velocity-costmaps) | Christian Dondrup | Christian Dondrup | MIT | [`dynamic_reconfigure`](#) , [`nav_msgs`](#) , [`catkin`](#) , [`message_filters`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`hrsi_state_prediction`](#strands_hri) , [`rospy`](#) , [`hrsi_representation`](#strands_hri) , [`geometry_msgs`](#)  |
 | [hrsi_launch](apt://ros-kinetic-hrsi-launch) | Christian Dondrup | Christian Dondrup | MIT | [`hrsi_state_prediction`](#strands_hri) , [`catkin`](#) , [`hrsi_representation`](#strands_hri) , [`qsr_lib`](#strands_qsr_lib) , [`qsr_prob_rep`](#strands_qsr_lib) , [`hrsi_velocity_costmaps`](#strands_hri)  |
 | [hrsi_representation](apt://ros-kinetic-hrsi-representation) | Christian Dondrup | Christian Dondrup | MIT | [`dynamic_reconfigure`](#) , [`nav_msgs`](#) , [`roslib`](#) , [`catkin`](#) , [`qsr_lib`](#strands_qsr_lib) , [`std_msgs`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`sensor_msgs`](#) , [`rostest`](#) , [`geometry_msgs`](#) , [`rosunit`](#) , [`rospy`](#)  |
+| [hrsi_velocity_costmaps](apt://ros-kinetic-hrsi-velocity-costmaps) | Christian Dondrup | Christian Dondrup | MIT | [`dynamic_reconfigure`](#) , [`nav_msgs`](#) , [`catkin`](#) , [`message_filters`](#) , [`bayes_people_tracker`](#strands_perception_people) , [`hrsi_state_prediction`](#strands_hri) , [`rospy`](#) , [`hrsi_representation`](#strands_hri) , [`geometry_msgs`](#)  |
 ---
 
 # [strands_movebase](https://github.com/strands-project/strands_movebase.git)
@@ -503,6 +558,26 @@ __included packages:__
 | [door_pass](apt://ros-kinetic-door-pass) | gestom, Bruno Lacerda, Nick Hawes |  | MIT | [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`std_msgs`](#) , [`actionlib_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`message_generation`](#) , [`rospy`](#) , [`move_base_msgs`](#) , [`mary_tts`](#strands_ui) , [`nav_msgs`](#) , [`roscpp`](#) , [`actionlib`](#) , [`geometry_msgs`](#) , [`tf`](#) , [`robot_talk`](#strands_ui)  |
 ---
 
+# [iliad_smp](https://gitsvn-nt.oru.se/palmieri/iliad_smp.git)
+Source Code: https://gitsvn-nt.oru.se/palmieri/iliad_smp.git (branch: master)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: iliad_smp
+    uri: https://gitsvn-nt.oru.se/palmieri/iliad_smp.git
+    version: master
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [iliad_smp_global_planner](apt://ros-kinetic-iliad-smp-global-planner) | Luigi.Palmieri |  | Proprietary | [`catkin`](#) , [`costmap_2d`](#) , [`orunav_msgs`](#oru_navigation) , [`std_msgs`](#) , [`orunav_geometry`](#oru_navigation) , [`nav_core`](#) , [`orunav_rviz`](#oru_navigation) , [`ompl`](#) , [`steering_functions`](#steering_functions) , [`nav_msgs`](#) , [`roscpp`](#) , [`orunav_conversions`](#oru_navigation) , [`pluginlib`](#) , [`orunav_generic`](#oru_navigation) , [`geometry_msgs`](#) , [`visualization_msgs`](#) , [`tf`](#) , [`jsk_recognition_msgs`](#) , [`base_local_planner`](#)  |
+---
+
 # [strands_perception_people](https://github.com/strands-project/strands_perception_people.git)
 Source Code: https://github.com/strands-project/strands_perception_people.git (branch: kinetic-devel)
 
@@ -636,25 +711,27 @@ __included packages:__
 | [kmo_navserver](apt://ros-kinetic-kmo-navserver) | Henrik Andreasson |  | BSD | [`nav_msgs`](#) , [`rosconsole`](#) , [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`tf`](#) , [`cmake_modules`](#) , [`visualization_msgs`](#) , [`message_generation`](#) , [`rosbag`](#) , [`tf_conversions`](#)  |
 ---
 
-# [scitos_apps](https://github.com/strands-project/scitos_apps.git)
-Source Code: https://github.com/strands-project/scitos_apps.git (branch: hydro-devel)
+# [iliad_distribution](https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git)
+Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git (branch: master)
 
 
 __`rosinstall` definition:__
 
 ```
 - git:
-    local-name: scitos_apps
-    uri: https://github.com/strands-project/scitos_apps.git
-    version: hydro-devel
+    local-name: iliad_distribution
+    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git
+    version: master
 ```
 
 __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [scitos_ptu](apt://ros-kinetic-scitos-ptu) | Christian Dondrup |  | MIT | [`catkin`](#) , [`message_generation`](#) , [`rospy`](#) , [`actionlib`](#) , [`sensor_msgs`](#) , [`actionlib_msgs`](#)  |
-| [scitos_teleop](apt://ros-kinetic-scitos-teleop) | Christian Dondrup | Nick Hawes, Christian Dondrup | MIT | [`scitos_msgs`](#scitos_common) , [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`rospy`](#) , [`joy`](#) , [`message_generation`](#) , [`geometry_msgs`](#)  |
+| [iliad_launch_manipulation](apt://ros-kinetic-iliad-launch-manipulation) | Marc Hanheide |  | TODO | [`catkin`](#) , [`spencer_people_tracking_full`](#spencer_people_tracking)  |
+| [iliad_distribution](apt://ros-kinetic-iliad-distribution) | Marc Hanheide |  | MIT | [`frongo`](#fremen) , [`catkin`](#) , [`iliad_executive`](#iliad_execution) , [`frongoweb`](#fremen) , [`iliad_launch_system`](#iliad_distribution) , [`iliad_topological`](#iliad_execution) , [`iliad_launch_navigation`](#iliad_distribution) , [`hrsi_launch`](#strands_hri) , [`iliad_launch_manipulation`](#iliad_distribution) , [`hrsi_velocity_costmaps`](#strands_hri)  |
+| [iliad_launch_navigation](apt://ros-kinetic-iliad-launch-navigation) | Marc Hanheide |  | TODO | [`kmo_cpi_interface`](#kmo_interfaces) , [`catkin`](#) , [`spencer_people_tracking_full`](#spencer_people_tracking) , [`velodyne`](#velodyne) , [`iliad_human_perception_launch`](#iliad_human_perception) , [`iliad_smp_global_planner`](#iliad_smp) , [`iliad_topological`](#iliad_execution) , [`coordination_oru_ros`](#coordination_oru_ros) , [`kmo_fork_control`](#kmo_interfaces) , [`kmo_navserver`](#kmo_interfaces) , [`navigation_oru`](#oru_navigation)  |
+| [iliad_launch_system](apt://ros-kinetic-iliad-launch-system) | Marc Hanheide |  | TODO | [`iliad_launch_manipulation`](#iliad_distribution) , [`iliad_launch_navigation`](#iliad_distribution) , [`catkin`](#)  |
 ---
 
 # [coordination_oru_ros](https://github.com/FedericoPecora/coordination_oru_ros.git)
