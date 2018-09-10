@@ -519,7 +519,7 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [iliad_smp_global_planner](apt://ros-kinetic-iliad-smp-global-planner) | Luigi.Palmieri |  | Proprietary | [`catkin`](#) , [`costmap_2d`](#) , [`orunav_msgs`](#oru_navigation) , [`std_msgs`](#) , [`orunav_geometry`](#oru_navigation) , [`nav_core`](#) , [`orunav_rviz`](#oru_navigation) , [`ompl`](#) , [`steering_functions`](#steering_functions) , [`nav_msgs`](#) , [`roscpp`](#) , [`orunav_conversions`](#oru_navigation) , [`pluginlib`](#) , [`orunav_generic`](#oru_navigation) , [`geometry_msgs`](#) , [`visualization_msgs`](#) , [`tf`](#) , [`jsk_recognition_msgs`](#) , [`base_local_planner`](#)  |
+| [iliad_smp_global_planner](apt://ros-kinetic-iliad-smp-global-planner) | Luigi.Palmieri |  | Proprietary | [`pluginlib`](#) , [`orunav_msgs`](#oru_navigation) , [`catkin`](#) , [`costmap_2d`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`orunav_geometry`](#oru_navigation) , [`nav_core`](#) , [`orunav_rviz`](#oru_navigation) , [`angles`](#) , [`tf`](#) , [`ompl`](#) , [`steering_functions`](#steering_functions) , [`nav_msgs`](#) , [`roscpp`](#) , [`cliffmap_ros`](#) , [`orunav_conversions`](#oru_navigation) , [`orunav_generic`](#oru_navigation) , [`geometry_msgs`](#) , [`visualization_msgs`](#) , [`message_generation`](#) , [`jsk_recognition_msgs`](#) , [`base_local_planner`](#)  |
 ---
 
 # [strands_movebase](https://github.com/strands-project/strands_movebase.git)
