@@ -150,7 +150,7 @@ __included packages:__
 | ------- | ---------- | ------- | ------- | ---------- |
 | [mongodb_store_msgs](apt://ros-kinetic-mongodb-store-msgs) | Nick Hawes | Nick Hawes | MIT | [`message_generation`](#) , [`actionlib_msgs`](#) , [`message_runtime`](#) , [`catkin`](#) , [`actionlib`](#)  |
 | [libmongocxx_ros](apt://ros-kinetic-libmongocxx-ros) | Marc Hanheide |  | Apache | [`catkin`](#) , [`roscpp`](#)  |
-| [mongodb_store](apt://ros-kinetic-mongodb-store) | Chris Burbridge, Nick Hawes | Chris Burbridge, Nick Hawes | MIT | [`mongodb_store_msgs`](#mongodb_store) , [`catkin`](#) , [`roscpp`](#) , [`std_srvs`](#) , [`std_msgs`](#) , [`topic_tools`](#) , [`rostest`](#) , [`geometry_msgs`](#) , [`message_generation`](#) , [`rospy`](#) , [`libmongocxx_ros`](#mongodb_store)  |
+| [mongodb_store](apt://ros-kinetic-mongodb-store) | Nick Hawes | Chris Burbridge, Nick Hawes | MIT | [`mongodb_store_msgs`](#mongodb_store) , [`catkin`](#) , [`roscpp`](#) , [`std_srvs`](#) , [`std_msgs`](#) , [`topic_tools`](#) , [`rostest`](#) , [`geometry_msgs`](#) , [`message_generation`](#) , [`rospy`](#) , [`libmongocxx_ros`](#mongodb_store)  |
 ---
 
 # [scitos_apps](https://github.com/strands-project/scitos_apps.git)
