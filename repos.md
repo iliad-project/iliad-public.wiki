@@ -55,6 +55,10 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/strands-project/strands_ui.git
     version: hydro-devel
 - git:
+    local-name: depth_sensors
+    uri: https://github.com/LCAS/depth_sensors.git
+    version: master
+- git:
     local-name: strands_morse
     uri: https://github.com/strands-project/strands_morse.git
     version: kinetic-devel
@@ -82,6 +86,10 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     local-name: genjava
     uri: https://github.com/LCAS/genjava.git
     version: kinetic
+- git:
+    local-name: velodyne_simulator8
+    uri: https://github.com/LCAS/velodyne_simulator.git
+    version: gazebo8
 - git:
     local-name: strands_navigation
     uri: https://github.com/strands-project/strands_navigation.git
@@ -257,6 +265,28 @@ __included packages:__
 | [robot_talk](apt://ros-kinetic-robot-talk) | Lars Kunze |  | BSD | [`message_generation`](#) , [`catkin`](#) , [`rospy`](#) , [`mongodb_store`](#mongodb_store) , [`mary_tts`](#strands_ui)  |
 ---
 
+# [depth_sensors](https://github.com/LCAS/depth_sensors.git)
+Source Code: https://github.com/LCAS/depth_sensors.git (branch: master)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: depth_sensors
+    uri: https://github.com/LCAS/depth_sensors.git
+    version: master
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [kinect2_description](apt://ros-kinetic-kinect2-description) | Manuel Fernandez | Marvin Ludersdorfer | BSD | [`catkin`](#)  |
+| [kinect_control](apt://ros-kinetic-kinect-control) | Manuel Fernandez | Marvin Ludersdorfer | BSD | [`catkin`](#) , [`controller_manager`](#)  |
+| [asus_description](apt://ros-kinetic-asus-description) | Manuel Fernandez | Manuel Fernandez | BSD | [`catkin`](#) , [`kinect_control`](#depth_sensors) , [`turtlebot_description`](#)  |
+---
+
 # [strands_morse](https://github.com/strands-project/strands_morse.git)
 Source Code: https://github.com/strands-project/strands_morse.git (branch: kinetic-devel)
 
@@ -405,6 +435,26 @@ __included packages:__
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [genjava](apt://ros-kinetic-genjava) | Marc Hanheide | Daniel Stonier | BSD | [`rosjava_bootstrap`](#) , [`genmsg`](#) , [`catkin`](#) , [`rosjava_build_tools`](#)  |
+---
+
+# [velodyne_simulator8](https://github.com/LCAS/velodyne_simulator.git)
+Source Code: https://github.com/LCAS/velodyne_simulator.git (branch: gazebo8)
+
+
+__`rosinstall` definition:__
+
+```
+- git:
+    local-name: velodyne_simulator8
+    uri: https://github.com/LCAS/velodyne_simulator.git
+    version: gazebo8
+```
+
+__included packages:__
+
+| package | maintainer | authors | licence | depends on |
+| ------- | ---------- | ------- | ------- | ---------- |
+| [velodyne_description8](apt://ros-kinetic-velodyne-description8) | Manuel Fernandez-Carmona | Kevin Hallenbeck | BSD | [`catkin`](#) , [`urdf`](#) , [`xacro`](#)  |
 ---
 
 # [strands_navigation](https://github.com/strands-project/strands_navigation.git)
@@ -563,7 +613,7 @@ __included packages:__
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [orunav_constraint_extract](apt://ros-kinetic-orunav-constraint-extract) | Henrik Andreasson |  | TODO | [`nav_msgs`](#) , [`catkin`](#) , [`roscpp`](#) , [`orunav_conversions`](#oru_navigation) , [`orunav_msgs`](#oru_navigation) , [`std_msgs`](#) , [`orunav_geometry`](#oru_navigation) , [`cmake_modules`](#) , [`orunav_generic`](#oru_navigation) , [`orunav_rviz`](#oru_navigation) , [`tf`](#)  |
-| [cititruck_description](apt://ros-kinetic-cititruck-description) | Henrik Andreasson |  | TODO | [`catkin`](#)  |
+| [cititruck_description](apt://ros-kinetic-cititruck-description) | Henrik Andreasson |  | TODO | [`xacro`](#) , [`create_description`](#) , [`kinect2_description`](#depth_sensors) , [`urdf`](#) , [`catkin`](#) , [`velodyne_description8`](#velodyne_simulator8) , [`asus_description`](#depth_sensors) , [`kobuki_description`](#)  |
 | [orunav_params](apt://ros-kinetic-orunav-params) | Henrik Andreasson |  | TODO | [`catkin`](#)  |
 | [orunav_msgs](apt://ros-kinetic-orunav-msgs) | Henrik Andreasson, Federico Pecora |  | TODO | [`nav_msgs`](#) , [`catkin`](#) , [`message_generation`](#) , [`geometry_msgs`](#) , [`message_runtime`](#) , [`std_msgs`](#)  |
 | [orunav_debug](apt://ros-kinetic-orunav-debug) | Henrik Andreasson |  | TODO | [`orunav_node_utils`](#oru_navigation) , [`catkin`](#) , [`roscpp`](#) , [`orunav_conversions`](#oru_navigation) , [`orunav_msgs`](#oru_navigation) , [`orunav_geometry`](#oru_navigation) , [`cmake_modules`](#) , [`orunav_generic`](#oru_navigation) , [`orunav_rviz`](#oru_navigation) , [`tf`](#)  |
