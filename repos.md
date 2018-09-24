@@ -199,7 +199,7 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [iliad_human_perception_launch](apt://ros-kinetic-iliad-human-perception-launch) | Timm Linder |  | TODO | [`catkin`](#) , [`spencer_people_tracking_full`](#spencer_people_tracking) , [`multimaster_fkie`](#)  |
+| [iliad_human_perception_launch](apt://ros-kinetic-iliad-human-perception-launch) | Timm Linder |  | ILIAD-internal use only | [`catkin`](#) , [`rospy_message_converter`](#) , [`compressed_image_transport`](#) , [`spencer_people_tracking_full`](#spencer_people_tracking) , [`openni2_launch`](#) , [`cititruck_description`](#oru_navigation) , [`velodyne_pointcloud`](#velodyne) , [`multimaster_fkie`](#)  |
 ---
 
 # [iliad_execution](https://gitsvn-nt.oru.se/iliad/software/iliad_execution.git)
