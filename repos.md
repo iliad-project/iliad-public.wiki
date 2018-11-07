@@ -77,7 +77,7 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
 - git:
     local-name: strands_executive
     uri: https://github.com/strands-project/strands_executive.git
-    version: indigo-devel
+    version: kinetic-devel
 - git:
     local-name: graph_map
     uri: https://gitsvn-nt.oru.se/iliad/software/graph_map.git
@@ -371,7 +371,7 @@ __included packages:__
 ---
 
 # [strands_executive](https://github.com/strands-project/strands_executive.git)
-Source Code: https://github.com/strands-project/strands_executive.git (branch: indigo-devel)
+Source Code: https://github.com/strands-project/strands_executive.git (branch: kinetic-devel)
 
 
 __`rosinstall` definition:__
@@ -380,7 +380,7 @@ __`rosinstall` definition:__
 - git:
     local-name: strands_executive
     uri: https://github.com/strands-project/strands_executive.git
-    version: indigo-devel
+    version: kinetic-devel
 ```
 
 __included packages:__
