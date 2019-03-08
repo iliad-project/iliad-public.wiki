@@ -96,7 +96,7 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     version: indigo-devel
 - git:
     local-name: spencer_people_tracking
-    uri: https://github.com/lcas/spencer_people_tracking.git
+    uri: https://github.com/LCAS/spencer_people_tracking.git
     version: master
 - git:
     local-name: strands_apps
@@ -481,8 +481,8 @@ __included packages:__
 | [`topological_utils`](apt://ros-kinetic-topological-utils): _The topological_utils package_ | Jaime Pulido Fentanes | Jaime Pulido Fentanes | MIT | [`catkin`](#) , [`mongodb_store`](#mongodb_store) , [`message_runtime`](#) , [`topological_navigation`](#strands_navigation) , [`geometry_msgs`](#) , [`visualization_msgs`](#) , [`message_generation`](#) , [`rospy`](#)  |
 ---
 
-# [spencer_people_tracking](https://github.com/lcas/spencer_people_tracking.git)
-Source Code: https://github.com/lcas/spencer_people_tracking.git (branch: master)
+# [spencer_people_tracking](https://github.com/LCAS/spencer_people_tracking.git)
+Source Code: https://github.com/LCAS/spencer_people_tracking.git (branch: master)
 
 
 __`rosinstall` definition:__
@@ -490,7 +490,7 @@ __`rosinstall` definition:__
 ```
 - git:
     local-name: spencer_people_tracking
-    uri: https://github.com/lcas/spencer_people_tracking.git
+    uri: https://github.com/LCAS/spencer_people_tracking.git
     version: master
 ```
 
