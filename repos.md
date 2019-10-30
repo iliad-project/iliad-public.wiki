@@ -50,10 +50,6 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/LCAS/genjava.git
     version: kinetic
 - git:
-    local-name: velodyne
-    uri: https://github.com/OrebroUniversity/velodyne.git
-    version: master
-- git:
     local-name: persistent_topics
     uri: https://github.com/marc-hanheide/persistent_topics.git
     version: develop
@@ -131,7 +127,7 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`graph_map`](apt://ros-kinetic-graph-map): _The graph_map package_ | Daniel Adolfsson | Daniel Adolfsson, Henrik Andreasson | TODO | [`ndt_offline`](#) , [`ndt_map`](#) , [`catkin`](#) , [`sensor_msgs`](#) , [`cmake_modules`](#) , [`pcl_conversions`](#) , [`velodyne_msgs`](#velodyne) , [`ndt_registration`](#) , [`pcl_ros`](#) , [`laser_geometry`](#) , [`genmsg`](#) , [`roscpp`](#) , [`ndt_generic`](#) , [`ndt_rviz`](#) , [`ndt_localization`](#) , [`eigen_conversions`](#) , [`octomap`](#) , [`geometry_msgs`](#) , [`tf_conversions`](#) , [`tf`](#)  |
+| [`graph_map`](apt://ros-kinetic-graph-map): _The graph_map package_ | Daniel Adolfsson | Daniel Adolfsson, Henrik Andreasson | TODO | [`ndt_offline`](#) , [`ndt_map`](#) , [`catkin`](#) , [`sensor_msgs`](#) , [`cmake_modules`](#) , [`pcl_conversions`](#) , [`velodyne_msgs`](#) , [`ndt_registration`](#) , [`pcl_ros`](#) , [`laser_geometry`](#) , [`genmsg`](#) , [`roscpp`](#) , [`ndt_generic`](#) , [`ndt_rviz`](#) , [`ndt_localization`](#) , [`eigen_conversions`](#) , [`octomap`](#) , [`geometry_msgs`](#) , [`tf_conversions`](#) , [`tf`](#)  |
 ---
 
 # [depth_sensors](https://github.com/LCAS/depth_sensors.git)
@@ -173,7 +169,7 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`iliad_human_perception_launch`](apt://ros-kinetic-iliad-human-perception-launch): _Launch files for human perception in ILIAD_ | Timm Linder |  | ILIAD-internal use only | [`spencer_tracking_msgs`](#spencer_people_tracking) , [`catkin`](#) , [`rospy_message_converter`](#) , [`compressed_image_transport`](#) , [`spencer_tracking_utils`](#spencer_people_tracking) , [`srl_nearest_neighbor_tracker`](#spencer_people_tracking) , [`openni2_launch`](#) , [`cititruck_description`](#oru_navigation) , [`velodyne_pointcloud`](#velodyne) , [`spencer_detected_person_association`](#spencer_people_tracking) , [`multimaster_fkie`](#)  |
+| [`iliad_human_perception_launch`](apt://ros-kinetic-iliad-human-perception-launch): _Launch files for human perception in ILIAD_ | Timm Linder |  | ILIAD-internal use only | [`spencer_tracking_msgs`](#spencer_people_tracking) , [`catkin`](#) , [`rospy_message_converter`](#) , [`compressed_image_transport`](#) , [`spencer_tracking_utils`](#spencer_people_tracking) , [`srl_nearest_neighbor_tracker`](#spencer_people_tracking) , [`openni2_launch`](#) , [`cititruck_description`](#oru_navigation) , [`velodyne_pointcloud`](#) , [`spencer_detected_person_association`](#spencer_people_tracking) , [`multimaster_fkie`](#)  |
 ---
 
 # [genjava](https://github.com/LCAS/genjava.git)
@@ -194,28 +190,6 @@ __included packages:__
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [`genjava`](apt://ros-kinetic-genjava): _Java ROS message and service generators._ | Marc Hanheide | Daniel Stonier | BSD | [`rosjava_bootstrap`](#) , [`genmsg`](#) , [`catkin`](#) , [`rosjava_build_tools`](#)  |
----
-
-# [velodyne](https://github.com/OrebroUniversity/velodyne.git)
-Source Code: https://github.com/OrebroUniversity/velodyne.git (branch: master)
-
-
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: velodyne
-    uri: https://github.com/OrebroUniversity/velodyne.git
-    version: master
-```
-
-__included packages:__
-
-| package | maintainer | authors | licence | depends on |
-| ------- | ---------- | ------- | ------- | ---------- |
-| [`velodyne_msgs`](apt://ros-kinetic-velodyne-msgs): _ROS message definitions for Velodyne 3D LIDARs._ | Jack O'Quin | Jack O'Quin | BSD | [`message_generation`](#) , [`catkin`](#) , [`message_runtime`](#) , [`std_msgs`](#)  |
-| [`velodyne_pointcloud`](apt://ros-kinetic-velodyne-pointcloud): _Point cloud conversions for Velodyne 3D LIDARs._ | Jack O'Quin | Jack O'Quin, Piyush Khandelwal, Jesse Vera | BSD | [`dynamic_reconfigure`](#) , [`catkin`](#) , [`sensor_msgs`](#) , [`angles`](#) , [`pcl_conversions`](#) , [`pcl_ros`](#) , [`roslaunch`](#) , [`roscpp`](#) , [`pluginlib`](#) , [`roslib`](#) , [`velodyne_driver`](#velodyne) , [`velodyne_msgs`](#velodyne) , [`rostest`](#) , [`tf2_ros`](#) , [`tf`](#) , [`nodelet`](#)  |
-| [`velodyne_driver`](apt://ros-kinetic-velodyne-driver): _ROS device driver for Velodyne 3D LIDARs._ | Jack O'Quin, Brice Rebsamen | Jack O'Quin, Patrick Beeson, Michael Quinlan, Yaxin Liu | BSD | [`dynamic_reconfigure`](#) , [`roslaunch`](#) , [`catkin`](#) , [`roscpp`](#) , [`pluginlib`](#) , [`diagnostic_updater`](#) , [`velodyne_msgs`](#velodyne) , [`rostest`](#) , [`tf`](#) , [`nodelet`](#)  |
 ---
 
 # [persistent_topics](https://github.com/marc-hanheide/persistent_topics.git)
