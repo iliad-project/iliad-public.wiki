@@ -39,10 +39,6 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git
     version: master
 - git:
-    local-name: genjava
-    uri: https://github.com/LCAS/genjava.git
-    version: kinetic
-- git:
     local-name: persistent_topics
     uri: https://github.com/marc-hanheide/persistent_topics.git
     version: develop
@@ -163,26 +159,6 @@ __included packages:__
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
 | [`iliad_human_perception_launch`](apt://ros-kinetic-iliad-human-perception-launch): _Launch files for human perception in ILIAD_ | Timm Linder |  | ILIAD-internal use only | [`spencer_tracking_msgs`](#spencer_people_tracking) , [`catkin`](#) , [`rospy_message_converter`](#) , [`compressed_image_transport`](#) , [`spencer_tracking_utils`](#spencer_people_tracking) , [`srl_nearest_neighbor_tracker`](#spencer_people_tracking) , [`openni2_launch`](#) , [`cititruck_description`](#oru_navigation) , [`velodyne_pointcloud`](#) , [`spencer_detected_person_association`](#spencer_people_tracking) , [`multimaster_fkie`](#)  |
----
-
-# [genjava](https://github.com/LCAS/genjava.git)
-Source Code: https://github.com/LCAS/genjava.git (branch: kinetic)
-
-
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: genjava
-    uri: https://github.com/LCAS/genjava.git
-    version: kinetic
-```
-
-__included packages:__
-
-| package | maintainer | authors | licence | depends on |
-| ------- | ---------- | ------- | ------- | ---------- |
-| [`genjava`](apt://ros-kinetic-genjava): _Java ROS message and service generators._ | Marc Hanheide | Daniel Stonier | BSD | [`rosjava_bootstrap`](#) , [`genmsg`](#) , [`catkin`](#) , [`rosjava_build_tools`](#)  |
 ---
 
 # [persistent_topics](https://github.com/marc-hanheide/persistent_topics.git)
@@ -310,8 +286,8 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`coordination_oru_msgs`](apt://ros-kinetic-coordination-oru-msgs): _The coordination_oru_msgs package_ | Marc Hanheide |  | TODO | [`genjava`](#genjava) , [`orunav_msgs`](#oru_navigation) , [`catkin`](#) , [`roslib`](#) , [`rosjava_build_tools`](#)  |
-| [`coordination_oru_ros`](apt://ros-kinetic-coordination-oru-ros): _The coordination_oru_ros package_ | Federico Pecora |  | GPLv3 | [`roslib`](#) , [`catkin`](#) , [`rosjava_messages`](#) , [`genjava`](#genjava) , [`message_runtime`](#) , [`rosjava_build_tools`](#) , [`coordination_oru_msgs`](#coordination_oru_ros) , [`message_generation`](#)  |
+| [`coordination_oru_msgs`](apt://ros-kinetic-coordination-oru-msgs): _The coordination_oru_msgs package_ | Marc Hanheide |  | TODO | [`genjava`](#) , [`orunav_msgs`](#oru_navigation) , [`catkin`](#) , [`roslib`](#) , [`rosjava_build_tools`](#)  |
+| [`coordination_oru_ros`](apt://ros-kinetic-coordination-oru-ros): _The coordination_oru_ros package_ | Federico Pecora |  | GPLv3 | [`roslib`](#) , [`catkin`](#) , [`rosjava_messages`](#) , [`genjava`](#) , [`message_runtime`](#) , [`rosjava_build_tools`](#) , [`coordination_oru_msgs`](#coordination_oru_ros) , [`message_generation`](#)  |
 ---
 
 # [steering_functions](https://github.com/iliad-project/steering_functions.git)
