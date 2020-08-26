@@ -35,10 +35,6 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://github.com/LCAS/depth_sensors.git
     version: master
 - git:
-    local-name: iliad_human_perception
-    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git
-    version: master
-- git:
     local-name: persistent_topics
     uri: https://github.com/marc-hanheide/persistent_topics.git
     version: develop
@@ -55,8 +51,8 @@ Copy the following code block into the file `.rosinstall` in your `src/` directo
     uri: https://gitsvn-nt.oru.se/iliad/software/iliad_metapackage.git
     version: master
 - git:
-    local-name: spencer_people_tracking
-    uri: https://github.com/LCAS/spencer_people_tracking.git
+    local-name: iliad_human_perception
+    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git
     version: master
 - git:
     local-name: coordination_oru_ros
@@ -141,26 +137,6 @@ __included packages:__
 | [`asus_description`](apt://ros-kinetic-asus-description): _Description of Asus xtion pro live sensor._ | Manuel Fernandez | Manuel Fernandez | BSD | [`catkin`](#) , [`kinect_control`](#depth_sensors) , [`turtlebot_description`](#)  |
 ---
 
-# [iliad_human_perception](https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git)
-Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git (branch: master)
-
-
-__`rosinstall` definition:__
-
-```
-- git:
-    local-name: iliad_human_perception
-    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git
-    version: master
-```
-
-__included packages:__
-
-| package | maintainer | authors | licence | depends on |
-| ------- | ---------- | ------- | ------- | ---------- |
-| [`iliad_human_perception_launch`](apt://ros-kinetic-iliad-human-perception-launch): _Launch files for human perception in ILIAD_ | Timm Linder |  | ILIAD-internal use only | [`spencer_tracking_msgs`](#spencer_people_tracking) , [`catkin`](#) , [`rospy_message_converter`](#) , [`compressed_image_transport`](#) , [`spencer_tracking_utils`](#spencer_people_tracking) , [`srl_nearest_neighbor_tracker`](#spencer_people_tracking) , [`openni2_launch`](#) , [`cititruck_description`](#oru_navigation) , [`velodyne_pointcloud`](#) , [`spencer_detected_person_association`](#spencer_people_tracking) , [`multimaster_fkie`](#)  |
----
-
 # [persistent_topics](https://github.com/marc-hanheide/persistent_topics.git)
 Source Code: https://github.com/marc-hanheide/persistent_topics.git (branch: develop)
 
@@ -243,16 +219,16 @@ __included packages:__
 | [`iliad_launch_system`](apt://ros-kinetic-iliad-launch-system): _The iliad_launch_system package_ | Marc Hanheide |  | BSD | [`rosduct`](#rosduct) , [`persistent_topics`](#persistent_topics) , [`catkin`](#)  |
 ---
 
-# [spencer_people_tracking](https://github.com/LCAS/spencer_people_tracking.git)
-Source Code: https://github.com/LCAS/spencer_people_tracking.git (branch: master)
+# [iliad_human_perception](https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git)
+Source Code: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git (branch: master)
 
 
 __`rosinstall` definition:__
 
 ```
 - git:
-    local-name: spencer_people_tracking
-    uri: https://github.com/LCAS/spencer_people_tracking.git
+    local-name: iliad_human_perception
+    uri: https://gitsvn-nt.oru.se/iliad/software/iliad_human_perception.git
     version: master
 ```
 
@@ -260,13 +236,7 @@ __included packages:__
 
 | package | maintainer | authors | licence | depends on |
 | ------- | ---------- | ------- | ------- | ---------- |
-| [`spencer_control_msgs`](apt://ros-kinetic-spencer-control-msgs): _Messages used for controlling the SPENCER robot platform._ | Timm Linder | Timm Linder | BSD | [`roslib`](#) , [`catkin`](#) , [`roscpp`](#) , [`message_generation`](#) , [`message_runtime`](#) , [`std_msgs`](#)  |
-| [`spencer_tracking_msgs`](apt://ros-kinetic-spencer-tracking-msgs): _Messages used for Person Detection and Tracking_ | Timm Linder, Stefan Breuers, Lucas Beyer | Timm Linder, Stefan Breuers, Lucas Beyer | BSD | [`roslib`](#) , [`catkin`](#) , [`roscpp`](#) , [`message_generation`](#) , [`geometry_msgs`](#) , [`message_runtime`](#) , [`std_msgs`](#)  |
-| [`srl_laser_segmentation`](apt://ros-kinetic-srl-laser-segmentation): _Messages and algorithms + ROS nodes for segmentation and annotation of laserscans_ | Timm Linder | Matthias Luber, Timm Linder | BSD | [`spencer_tracking_msgs`](#spencer_people_tracking) , [`roslib`](#) , [`catkin`](#) , [`roscpp`](#) , [`std_msgs`](#) , [`message_runtime`](#) , [`sensor_msgs`](#) , [`eigen_conversions`](#) , [`visualization_msgs`](#) , [`message_generation`](#)  |
-| [`spencer_tracking_utils`](apt://ros-kinetic-spencer-tracking-utils): _Utilities for filtering spencer_tracking_msgs/TrackedPersons output of a person tracker_ | Timm Linder |  | BSD | [`nav_msgs`](#) , [`spencer_tracking_msgs`](#spencer_people_tracking) , [`catkin`](#) , [`roscpp`](#) , [`roslib`](#) , [`eigen_conversions`](#) , [`cmake_modules`](#) , [`rospy`](#) , [`tf`](#)  |
-| [`spencer_diagnostics`](apt://ros-kinetic-spencer-diagnostics): _Easy-to-use diagnostic tools (e.g. MonitoredPublisher) that publish diagnostic_msgs/DiagnosticArray messages which can be processed by diagnostic_aggregator and displayed by rqt_runtime_monitor or rqt_robot_monitor._ | Timm Linder | Timm Linder | BSD | [`spencer_control_msgs`](#spencer_people_tracking) , [`catkin`](#) , [`roscpp`](#) , [`diagnostic_updater`](#) , [`tf`](#) , [`roslib`](#) , [`diagnostic_msgs`](#)  |
-| [`srl_nearest_neighbor_tracker`](apt://ros-kinetic-srl-nearest-neighbor-tracker): _Nearest-neighbor person tracker_ | Timm Linder | Timm Linder, Fabian Girrbach | BSD | [`spencer_tracking_msgs`](#spencer_people_tracking) , [`catkin`](#) , [`roslib`](#) , [`srl_laser_segmentation`](#spencer_people_tracking) , [`eigen_conversions`](#) , [`spencer_diagnostics`](#spencer_people_tracking) , [`cmake_modules`](#) , [`angles`](#) , [`tf`](#) , [`tf_conversions`](#)  |
-| [`spencer_detected_person_association`](apt://ros-kinetic-spencer-detected-person-association): _Provides C++ nodelets for fusing spencer_tracking_msgs/DetectedPersons messages output by different detectors, associating detected persons with tracked persons, and associating persons detected by a single detector with fused detections in the form of spencer_tracking_msgs/CompositeDetectedPersons messages._ | Timm Linder |  | BSD | [`spencer_tracking_msgs`](#spencer_people_tracking) , [`roslib`](#) , [`catkin`](#) , [`roscpp`](#) , [`message_filters`](#) , [`message_runtime`](#) , [`std_msgs`](#) , [`eigen_conversions`](#) , [`cmake_modules`](#) , [`rospy`](#) , [`message_generation`](#) , [`nodelet`](#) , [`tf_conversions`](#)  |
+| [`iliad_human_perception_launch`](apt://ros-kinetic-iliad-human-perception-launch): _Launch files for human perception in ILIAD_ | Timm Linder |  | ILIAD-internal use only | [`spencer_tracking_msgs`](#) , [`catkin`](#) , [`rospy_message_converter`](#) , [`compressed_image_transport`](#) , [`spencer_tracking_utils`](#) , [`srl_nearest_neighbor_tracker`](#) , [`openni2_launch`](#) , [`cititruck_description`](#oru_navigation) , [`velodyne_pointcloud`](#) , [`spencer_detected_person_association`](#) , [`multimaster_fkie`](#)  |
 ---
 
 # [coordination_oru_ros](https://github.com/FedericoPecora/coordination_oru_ros.git)
